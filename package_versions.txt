@@ -551,7 +551,7 @@ libxxf86vm1                     1:1.1.4-2                              deb
 libxxhash0                      0.8.3-2build1                          deb                        
 libz3-4                         4.13.3-1build1                         deb                        
 libzstd1                        1.5.7+dfsg-3                           deb                        
-linux-libc-dev                  7.0.0-44.44                            deb                        
+linux-libc-dev                  7.0.0-48.48                            deb                        
 locales                         2.43-2ubuntu2.7                        deb                        
 login                           1:4.16.0-2+really2.41.3-3ubuntu2.4     deb                        
 login.defs                      1:4.17.4-2ubuntu3                      deb                        
